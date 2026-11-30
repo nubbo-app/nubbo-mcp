@@ -9,6 +9,7 @@
   },
   "homepage": "https://nubbo.app/integrations/mcp/",
   "repository": "https://github.com/nubbo-app/nubbo-mcp",
+  "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": [
     "nubbo",
