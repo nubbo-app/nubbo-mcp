@@ -1,0 +1,32 @@
+{
+  "name": "nubbo",
+  "displayName": "Nubbo",
+  "version": "1.0.0",
+  "description": "Take control of your object storage. One workspace for all your S3-compatible storage, right from Cursor.",
+  "author": {
+    "name": "Nubbo",
+    "email": "info@nubbo.app"
+  },
+  "homepage": "https://nubbo.app/integrations/mcp/",
+  "repository": "https://github.com/nubbo-app/nubbo-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "nubbo",
+    "s3",
+    "object-storage",
+    "cloudflare-r2",
+    "backblaze-b2",
+    "wasabi",
+    "digitalocean-spaces",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "nubbo",
+    "s3",
+    "storage",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

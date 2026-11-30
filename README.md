@@ -27,7 +27,15 @@ Open [chatgpt.com/plugins](https://chatgpt.com/plugins), press **+** and **Add c
 
 ### Cursor
 
-Cursor connects with an API key. Create one in Nubbo under **Settings › API** and add the server to `~/.cursor/mcp.json`:
+[![Add Nubbo to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
+
+Press **Add to Cursor**, install the server and sign in to Nubbo when Cursor asks. This link opens Cursor directly:
+
+```text
+cursor://anysphere.cursor-deeplink/mcp/install?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=
+```
+
+You can also connect with an API key. Create one in Nubbo under **Settings › API** and add the server to `~/.cursor/mcp.json`:
 
 ```json
 {
