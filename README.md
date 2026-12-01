@@ -1,6 +1,6 @@
 # Nubbo MCP server
 
-Take control of your object storage from your AI assistant: Claude, ChatGPT, Cursor or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
+Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build (formerly Cursor) or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
 
 This is a hosted server: there is nothing to install or run.
 
@@ -25,17 +25,17 @@ Open **Customize › Connectors**, press **+** and **Add custom connector**. Nam
 
 Open [chatgpt.com/plugins](https://chatgpt.com/plugins), press **+** and **Add custom MCP server**. Name it Nubbo, paste the address into **Server URL**, choose **OAuth** and create the plugin. Then install it and type `@Nubbo` in the chat.
 
-### Cursor
+### Grok Build
 
-[![Add Nubbo to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
+[![Add Nubbo to Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
 
-Press **Add to Cursor**, install the server and sign in to Nubbo when Cursor asks. This link opens Cursor directly:
+Press **Add to Grok Build**, confirm the install and sign in to Nubbo when Grok Build asks. This link opens the Grok Build desktop app directly:
 
 ```text
 cursor://anysphere.cursor-deeplink/mcp/install?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=
 ```
 
-You can also connect with an API key. Create one in Nubbo under **Settings › API** and add the server to `~/.cursor/mcp.json`:
+You can also add the address to `~/.cursor/mcp.json` (Grok Build keeps that path) and sign in when Grok Build asks. To connect with an API key instead, create one in Nubbo under **Settings › API** and add it as a header in the same file:
 
 ```json
 {
@@ -54,7 +54,7 @@ When you connect, you choose the space, the access (read only or read and write)
 
 ## Docs
 
-- Guide: [Connect Nubbo to Claude, ChatGPT or Cursor](https://nubbo.app/guides/connect-mcp/)
+- Guide: [Connect Nubbo to Claude, ChatGPT or Grok Build](https://nubbo.app/guides/connect-mcp/)
 - MCP server: [nubbo.app/integrations/mcp](https://nubbo.app/integrations/mcp/)
 - API reference: [api.nubbo.app/v1/docs](https://api.nubbo.app/v1/docs)
 - Support: info@nubbo.app
