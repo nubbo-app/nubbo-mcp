@@ -29,13 +29,13 @@ Open [chatgpt.com/plugins](https://chatgpt.com/plugins), press **+** and **Add c
 
 [![Add Nubbo to Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
 
-Press the button, install the server and sign in to Nubbo when Grok Build asks. This link opens the Grok Build desktop app directly:
+Press **Add to Grok Build**, confirm the install and sign in to Nubbo when Grok Build asks. This link opens the Grok Build desktop app directly:
 
 ```text
 cursor://anysphere.cursor-deeplink/mcp/install?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=
 ```
 
-You can also open **Customize** in the sidebar and add the address there. To connect with an API key instead, create one in Nubbo under **Settings › API** and add the server to `~/.cursor/mcp.json` (Grok Build keeps that path):
+You can also add the address to `~/.cursor/mcp.json` (Grok Build keeps that path) and sign in when Grok Build asks. To connect with an API key instead, create one in Nubbo under **Settings › API** and add it as a header in the same file:
 
 ```json
 {
