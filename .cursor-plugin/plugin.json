@@ -1,8 +1,8 @@
 {
   "name": "nubbo",
   "displayName": "Nubbo",
-  "version": "1.0.1",
-  "description": "Take control of your object storage. One workspace for all your S3-compatible storage, right from Grok Build.",
+  "version": "1.0.2",
+  "description": "Take control of your object storage. One workspace for all your S3-compatible storage, right from your editor.",
   "author": {
     "name": "Nubbo",
     "email": "info@nubbo.app"
