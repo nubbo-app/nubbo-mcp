@@ -1,6 +1,6 @@
 # Nubbo MCP server
 
-Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build (formerly Cursor) or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
+Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
 
 This is a hosted server: there is nothing to install or run.
 
