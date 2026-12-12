@@ -1,7 +1,7 @@
 {
   "name": "nubbo",
   "version": "1.0.2",
-  "description": "Take control of your object storage. One workspace for all your S3-compatible storage: search, read, share and organise files in Amazon S3, Cloudflare R2, Backblaze B2, Wasabi and DigitalOcean Spaces.",
+  "description": "Take control of your object storage. One workspace for all your S3-compatible storage, right from your terminal.",
   "mcpServers": {
     "nubbo": {
       "httpUrl": "https://api.nubbo.app/mcp"

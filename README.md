@@ -2,7 +2,7 @@
 
 Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build, Gemini CLI, Antigravity CLI or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
 
-This is a hosted server: there is nothing to install or run.
+This is a hosted server: there is nothing to host or run.
 
 | | |
 |---|---|
@@ -60,7 +60,7 @@ If the browser does not open, run `/mcp auth nubbo` inside Gemini CLI.
 
 ### Antigravity CLI
 
-Clone this repository and install it as a plugin, then sign in to Nubbo when Antigravity asks:
+Clone this repository and install it as a plugin, then sign in to Nubbo when Antigravity CLI asks:
 
 ```bash
 git clone https://github.com/nubbo-app/nubbo-mcp
