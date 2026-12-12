@@ -1,6 +1,6 @@
 # Nubbo MCP server
 
-Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build, Gemini CLI or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
+Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build, Gemini CLI, Antigravity CLI or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
 
 This is a hosted server: there is nothing to install or run.
 
@@ -56,7 +56,16 @@ Install the extension and sign in to Nubbo when Gemini CLI asks:
 gemini extensions install https://github.com/nubbo-app/nubbo-mcp
 ```
 
-If the browser does not open, run `/mcp auth nubbo` inside Gemini CLI. In Antigravity CLI, bring it over with `agy plugin import gemini`.
+If the browser does not open, run `/mcp auth nubbo` inside Gemini CLI.
+
+### Antigravity CLI
+
+Clone this repository and install it as a plugin, then sign in to Nubbo when Antigravity asks:
+
+```bash
+git clone https://github.com/nubbo-app/nubbo-mcp
+agy plugin install ./nubbo-mcp
+```
 
 ## You decide the access
 
