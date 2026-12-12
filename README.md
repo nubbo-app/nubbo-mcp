@@ -27,9 +27,7 @@ Open Nubbo in the [ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_ap
 
 ### Grok Build
 
-Open Nubbo in the [Grok Build directory](https://grok-build.directory/plugins/nubbo), press **Add to Grok Build** and sign in to Nubbo. This button and link open the Grok Build desktop app directly:
-
-[![Add Nubbo to Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
+Open Nubbo in the [Grok Build directory](https://grok-build.directory/plugins/nubbo), press **Add to Grok Build** and sign in to Nubbo. To skip the directory, [add Nubbo to Grok Build](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=) straight away, or open this link to go to the Grok Build desktop app directly:
 
 ```text
 cursor://anysphere.cursor-deeplink/mcp/install?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=
