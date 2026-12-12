@@ -50,17 +50,15 @@ You can also add the address to `~/.cursor/mcp.json` (Grok Build keeps that path
 
 ### Gemini CLI
 
-Install the extension and sign in to Nubbo when Gemini CLI asks:
+Install the extension, then run `/mcp auth nubbo` inside Gemini CLI and sign in to Nubbo in the browser:
 
 ```bash
 gemini extensions install https://github.com/nubbo-app/nubbo-mcp
 ```
 
-If the browser does not open, run `/mcp auth nubbo` inside Gemini CLI.
-
 ### Antigravity CLI
 
-Clone this repository and install it as a plugin, then sign in to Nubbo when Antigravity CLI asks:
+Clone this repository, install it as a plugin and sign in to Nubbo in the browser the first time Antigravity CLI uses it:
 
 ```bash
 git clone https://github.com/nubbo-app/nubbo-mcp
