@@ -13,23 +13,23 @@ This is a hosted server: there is nothing to host or run.
 
 ## Connect
 
-1. **Add the connector.** Copy `https://api.nubbo.app/mcp` into your assistant's connectors.
+1. **Add the connector.** Install Nubbo from your assistant's directory, or copy `https://api.nubbo.app/mcp` into its connectors.
 2. **Sign in to Nubbo.** Choose the space, the access and the buckets or projects it can use.
 3. **Ask away.** Your assistant only uses the access you chose.
 
 ### Claude
 
-Open **Customize › Connectors**, press **+** and **Add custom connector**. Name it Nubbo, paste the address and follow the steps up to **Add**. On Claude's Team and Enterprise plans, the organization owner adds it in **Organization settings › Connectors** and each person presses **Connect**.
+Find Nubbo in the [Claude directory](https://claude.ai/directory/connectors/nubbo) and press **Connect**. To add it as a custom connector instead, open **Plugins**, press **Add** and **Add custom connector**, paste the address in **Server URL** and follow the steps from **Continue**. On Claude's Team and Enterprise plans, the organization owner adds it in **Organization settings › Connectors** and each person presses **Connect**.
 
 ### ChatGPT
 
-Open [chatgpt.com/plugins](https://chatgpt.com/plugins), press **+** and **Add custom MCP server**. Name it Nubbo, paste the address into **Server URL**, choose **OAuth** and create the plugin. Then install it and type `@Nubbo` in the chat.
+Open Nubbo in the [ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_app_6b02aeec60f88191b38663b8e3a3aa0d), press **Install plugin** and sign in to Nubbo. In a Business, Enterprise or Edu workspace you can also add it by hand: open [chatgpt.com/plugins](https://chatgpt.com/plugins), press **+** and **Add custom MCP server**. Type Nubbo as the name, paste the address into **Server URL**, choose **OAuth**, press **Create as plugin** and install it. Either way, type `@Nubbo` in the chat to use it.
 
 ### Grok Build
 
-[![Add Nubbo to Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
+Open Nubbo in the [Grok Build directory](https://grok-build.directory/plugins/nubbo), press **Add to Grok Build** and sign in to Nubbo. This button and link open the Grok Build desktop app directly:
 
-Press **Add to Grok Build**, confirm the install and sign in to Nubbo when Grok Build asks. This link opens the Grok Build desktop app directly:
+[![Add Nubbo to Grok Build](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=)
 
 ```text
 cursor://anysphere.cursor-deeplink/mcp/install?name=nubbo&config=eyJ1cmwiOiJodHRwczovL2FwaS5udWJiby5hcHAvbWNwIn0=

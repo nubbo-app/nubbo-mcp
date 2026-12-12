@@ -1,4 +1,5 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "nubbo",
   "displayName": "Nubbo",
   "version": "1.0.2",
@@ -20,5 +21,10 @@
     "wasabi",
     "digitalocean-spaces",
     "mcp"
+  ],
+  "suggestedPrompts": [
+    "Show my Nubbo buckets and how much each one stores",
+    "Find last week's invoices in my buckets and create a share link that expires on Friday",
+    "Create a file request for the Deliveries folder"
   ]
 }
