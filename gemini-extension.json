@@ -1,7 +1,7 @@
 {
   "name": "nubbo",
-  "version": "1.0.2",
-  "description": "Take control of your object storage. One workspace for all your S3-compatible storage, right from your terminal.",
+  "version": "1.0.3",
+  "description": "Take control of your object storage. One workspace for all your S3-compatible storage.",
   "mcpServers": {
     "nubbo": {
       "httpUrl": "https://api.nubbo.app/mcp"
