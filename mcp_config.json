@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nubbo": {
+      "serverUrl": "https://api.nubbo.app/mcp"
+    }
+  }
+}
