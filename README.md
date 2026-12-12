@@ -1,6 +1,6 @@
 # Nubbo MCP server
 
-Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build, Gemini CLI, Antigravity CLI or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
+Take control of your object storage from your AI assistant: Claude, ChatGPT, Grok Build, Antigravity CLI, Gemini CLI or any MCP client. Nubbo works with Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and any S3-compatible storage.
 
 This is a hosted server: there is nothing to host or run.
 
@@ -48,21 +48,20 @@ You can also add the address to `~/.cursor/mcp.json` (Grok Build keeps that path
 }
 ```
 
+### Antigravity CLI
+
+Install the plugin and sign in to Nubbo in the browser the first time Antigravity CLI uses it:
+
+```bash
+agy plugin install https://github.com/nubbo-app/nubbo-mcp
+```
+
 ### Gemini CLI
 
-Install the extension, then run `/mcp auth nubbo` inside Gemini CLI and sign in to Nubbo in the browser:
+If you still use Gemini CLI with a paid Gemini API key, install the extension, then run `/mcp auth nubbo` inside Gemini CLI and sign in to Nubbo in the browser:
 
 ```bash
 gemini extensions install https://github.com/nubbo-app/nubbo-mcp
-```
-
-### Antigravity CLI
-
-Clone this repository, install it as a plugin and sign in to Nubbo in the browser the first time Antigravity CLI uses it:
-
-```bash
-git clone https://github.com/nubbo-app/nubbo-mcp
-agy plugin install ./nubbo-mcp
 ```
 
 ## You decide the access
@@ -71,7 +70,7 @@ When you connect, you choose the space, the access (read only or read and write)
 
 ## Docs
 
-- Guide: [Connect Nubbo to Claude, ChatGPT or Grok Build](https://nubbo.app/guides/connect-mcp/)
+- Guide: [Connect Nubbo to Claude, ChatGPT, Grok Build or Antigravity CLI](https://nubbo.app/guides/connect-mcp/)
 - MCP server: [nubbo.app/integrations/mcp](https://nubbo.app/integrations/mcp/)
 - API reference: [api.nubbo.app/v1/docs](https://api.nubbo.app/v1/docs)
 - Support: info@nubbo.app
