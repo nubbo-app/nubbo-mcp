@@ -28,5 +28,10 @@
     "storage",
     "mcp"
   ],
-  "mcpServers": "./mcp.json"
+  "mcpServers": {
+    "nubbo": {
+      "type": "http",
+      "url": "https://api.nubbo.app/mcp"
+    }
+  }
 }
