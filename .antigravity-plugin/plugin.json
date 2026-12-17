@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "nubbo",
   "displayName": "Nubbo",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Take control of your object storage. One workspace for all your S3-compatible storage.",
   "author": {
     "name": "Nubbo",
