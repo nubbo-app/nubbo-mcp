@@ -1,7 +1,7 @@
 {
   "name": "nubbo",
   "displayName": "Nubbo",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Take control of your object storage. One workspace for all your S3-compatible storage.",
   "author": {
     "name": "Nubbo",
@@ -10,7 +10,7 @@
   "homepage": "https://nubbo.app/integrations/mcp/",
   "repository": "https://github.com/nubbo-app/nubbo-mcp",
   "license": "MIT",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-padded.png",
   "keywords": [
     "nubbo",
     "s3",
@@ -28,5 +28,10 @@
     "storage",
     "mcp"
   ],
-  "mcpServers": "./mcp.json"
+  "mcpServers": {
+    "nubbo": {
+      "type": "http",
+      "url": "https://api.nubbo.app/mcp"
+    }
+  }
 }
