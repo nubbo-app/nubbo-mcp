@@ -10,7 +10,7 @@
   "homepage": "https://nubbo.app/integrations/mcp/",
   "repository": "https://github.com/nubbo-app/nubbo-mcp",
   "license": "MIT",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-padded.png",
   "keywords": [
     "nubbo",
     "s3",
